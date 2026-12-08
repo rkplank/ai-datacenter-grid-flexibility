@@ -1,0 +1,3 @@
+Scenario,NSE_MWh,CO2_Mt,CO2_Price_$/t,OpCost_RepDays_$M,OpCost_8760_$M,OpCost_Diff_%
+S1_StatusQuo,0.0,15.0,12.59,1325.6,1278.2,-3.58
+S4_JointFlexA,0.0,15.0,12.59,1326.6,1276.4,-3.79

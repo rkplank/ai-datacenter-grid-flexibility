@@ -1,0 +1,5 @@
+Scenario,DC_Zone,Alpha_%,Total_Cost_$M,New_Wire_MW,New_Wind_A_MW,New_Solar_MW,New_Gas_MW,New_Batt_A_MW,New_Batt_B_MW,CO2_kt,CO2_Price_$/t,PRM_Price_$/kWyr,Avg_LMP_A,Avg_LMP_B
+S1_StatusQuo,B,0,342.56,350.0,659.1,1120.7,264.0,85.4,0.0,1000.0,6.67,74.79,28.46,37.6
+S2_TempFlex,B,20,335.79,410.0,741.6,1005.1,227.8,91.2,0.0,1000.0,6.22,74.79,28.44,37.58
+S3_SpatialA,A,0,318.56,50.0,659.1,1120.7,264.0,85.4,0.0,1000.0,6.67,74.79,28.46,37.6
+S4_JointFlexA,A,20,308.17,50.0,680.6,1111.4,258.8,16.2,0.0,1000.0,6.67,74.69,28.39,37.53
