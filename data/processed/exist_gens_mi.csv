@@ -1,0 +1,15 @@
+name,zone,tech,is_vre,cap_mw,n_units,n_plants,heat_rate,fuel_price,vom,mc,er,for_rate,avail,cf_profile
+Exist_Solar_A,A,Exist_Solar,True,1158.3,39,39,0.0,0.0,0.0,0.0,0.0,0.0,1.0,Solar_A
+Exist_Wind_A,A,Exist_Wind,True,3691.1,39,32,0.0,0.0,0.0,0.0,0.0,0.0,1.0,Wind_A
+Gas_CC_A,A,Gas_CC,False,4544.1,46,9,7.3957,3.75,2.5,30.234,0.39242,0.05,1.0,
+Gas_CT_A,A,Gas_CT,False,2222.8,115,36,12.5059,3.75,6.0,52.897,0.66356,0.05,1.0,
+Hydro_Bio_A,A,Hydro_Bio,False,260.9,96,39,0.0,0.0,5.0,5.0,0.0,0.05,0.5,
+Nuclear_A,A,Nuclear,False,768.5,1,1,10.456,0.7,4.0,11.3192,0.0,0.04,1.0,
+OG_Steam_A,A,OG_Steam,False,1285.0,7,2,12.1137,3.75,6.0,51.4263,0.64275,0.05,1.0,
+Coal_B,B,Coal,False,1531.0,2,1,10.2022,2.0,2.5,22.9044,0.97451,0.05,1.0,
+Exist_Solar_B,B,Exist_Solar,True,47.9,11,11,0.0,0.0,0.0,0.0,0.0,0.0,1.0,Solar_B
+Gas_CC_B,B,Gas_CC,False,1467.4,14,4,6.5985,3.75,2.5,27.2444,0.35012,0.05,1.0,
+Gas_CT_B,B,Gas_CT,False,2075.8,66,16,13.0751,3.75,6.0,55.0315,0.69376,0.05,1.0,
+Hydro_Bio_B,B,Hydro_Bio,False,119.4,56,11,0.0,0.0,5.0,5.0,0.0,0.05,0.5,
+Nuclear_B,B,Nuclear,False,1141.0,1,1,10.456,0.7,4.0,11.3192,0.0,0.04,1.0,
+OG_Steam_B,B,OG_Steam,False,785.0,1,1,10.625,3.75,6.0,45.8438,0.56376,0.05,1.0,
