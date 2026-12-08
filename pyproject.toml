@@ -1,0 +1,21 @@
+[project]
+name = "ai-datacenter-flexibility-cem"
+version = "1.0.0"
+description = "Two-zone capacity expansion LP: spatial siting vs. temporal flexibility of AI data centers in a decarbonized 2030 Michigan grid"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Regan Plank" }]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["archive", "Submission", "career"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E731", "E402", "E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not slow'"
+markers = ["slow: full Michigan solves (minutes); run with  pytest -m slow"]

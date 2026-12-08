@@ -1,0 +1,10 @@
+# conda env create -f environment.yml && conda activate ioe491
+name: ioe491
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - glpk=5.0          # optional: only used for the GLPK-vs-HiGHS cross-check
+  - pip
+  - pip:
+      - -r requirements.txt

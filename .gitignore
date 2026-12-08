@@ -1,0 +1,41 @@
+# --- never commit: graded submission, personal/career notes, archived material ---
+Submission/
+archive/
+career/
+
+# --- secrets ---
+.env
+.env.*
+
+# --- large raw data (download with: python src/fetch_atb.py) ---
+data/raw/ATBe.csv
+
+# --- python / tooling ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+
+# --- OS / Office ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# --- solver logs and scratch ---
+*.log
+*.glp
+*.lp
+*.mps
+*.sol
+tmp*/
+
+# --- course PDFs and other documents (docs/report.pdf is the only allowed PDF) ---
+*.pdf
+!docs/report.pdf
+*.docx
+*.pptx
+*.zip

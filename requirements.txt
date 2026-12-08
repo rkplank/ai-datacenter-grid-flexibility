@@ -1,0 +1,12 @@
+# Pinned to the versions used to produce results/ (conda env "ioe491", Python 3.12.14).
+pyomo==6.10.1
+highspy==1.15.1
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pvlib==0.16.1
+openpyxl==3.1.5
+requests==2.34.2
+pytest==9.2.0
