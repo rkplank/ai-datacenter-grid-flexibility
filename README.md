@@ -28,6 +28,14 @@ All figures are in 2022$ and come from `results/michigan/*.csv`. To re-derive th
   **$1.3M/yr**, because local gas serves Detroit. Under the 15 Mt cap it saves **$100.0M/yr**,
   and joint savings grow to $271.5M/yr at 11.5 Mt.
 
+![Jul 28 binding reserve-margin day: S1 vs. S4 dispatch, corridor flow and AI load](results/michigan/figures/fig2_peak_day_dispatch.png)
+
+*Jul 28, the binding reserve-margin day (h20), in S1 (urban rigid) vs. S4 (rural flexible):
+dispatch, corridor flow vs. built limit (7.92 vs. 5.92 GW), and AI campus load. The LP has
+alternative optima, so the S4 load-shift shape in this figure can differ from the one in
+[docs/report.pdf](docs/report.pdf) at identical cost, with the same 400 MW cut at the binding
+Jul 28 h20 hour (see the [Reproducibility note](#reproducibility-note)).*
+
 ## What I built
 
 - **Two-zone LP capacity expansion model** (`src/model.py`). A rural wind and solar hub (Zone A:
@@ -194,4 +202,4 @@ Systems), University of Michigan, Fall 2026.
 
 ## Author
 
-**Regan Plank**: [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [email](mailto:YOUR-EMAIL)
+Regan Plank · rplank@umich.edu · GitHub: [rkplank](https://github.com/rkplank)
